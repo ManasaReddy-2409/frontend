@@ -1,0 +1,159 @@
+.enable-location-page {
+  min-height: 100vh;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.location-container {
+  width: 100%;
+  max-width: 500px;
+}
+
+.location-card {
+  background: white;
+  text-align: center;
+}
+
+.location-icon-circle {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 32px;
+  background: #e3f2fd;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.location-pin-icon {
+  font-size: 64px;
+  color: #1a5f7a;
+}
+
+.location-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+  margin: 0 0 16px;
+}
+
+.location-subtitle {
+  font-size: 16px;
+  color: #666;
+  margin: 0 0 40px;
+  line-height: 1.6;
+}
+
+.location-features {
+  text-align: left;
+  margin-bottom: 40px;
+}
+
+.location-feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.feature-icon {
+  font-size: 32px;
+  flex-shrink: 0;
+}
+
+.feature-content {
+  flex: 1;
+}
+
+.feature-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin: 0 0 4px;
+}
+
+.feature-description {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.location-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.btn-allow-location {
+  width: 100%;
+  padding: 16px;
+  background: #FF6B35;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-allow-location:hover:not(:disabled) {
+  background: #e55a2b;
+}
+
+.btn-allow-location:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-skip-location {
+  width: 100%;
+  padding: 16px;
+  background: white;
+  color: #666;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-skip-location:hover {
+  background: #f5f5f5;
+}
+
+.location-security-note {
+  font-size: 13px;
+  color: #999;
+  text-align: center;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+@media (max-width: 768px) {
+  .location-card {
+    padding: 0;
+  }
+  
+  .location-title {
+    font-size: 24px;
+  }
+
+  .location-feature {
+    gap: 12px;
+  }
+
+  .feature-icon {
+    font-size: 28px;
+  }
+}
+

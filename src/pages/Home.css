@@ -1,0 +1,127 @@
+/* MOBILE APP BASE */
+.home {
+  background: #f5f7fa;
+  min-height: 100vh;
+  padding-bottom: 80px;
+  font-family: "Poppins", sans-serif;
+}
+
+/* HEADER */
+.home-header {
+  background: #2d6f88;
+  padding: 18px 16px 22px;
+  color: white;
+}
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hello {
+  font-size: 16px;
+  opacity: 1.9;
+  color: rgb(229, 201, 129);
+}
+
+.username {
+  font-size: 22px;
+  font-weight: 700;
+  color: rgb(229, 201, 129);
+}
+
+.bell {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 18px;
+}
+
+/* SEARCH */
+.search-box {
+  background: white;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  padding: 12px 14px;
+  margin-top: 16px;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  flex: 1;
+  font-size: 15px;
+}
+
+.search-icon {
+  margin-right: 8px;
+  color: #777;
+}
+
+/* CATEGORIES */
+.categories {
+  background: white;
+  margin-top: 10px;
+  padding: 20px 16px;
+}
+
+.categories-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.categories-head h3 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.categories-head a {
+  font-size: 14px;
+  color: #2d6f88;
+  text-decoration: none;
+}
+
+/* EXACT 2 PER ROW GRID */
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.category-card {
+  background: #f8fbfc;
+  border-radius: 16px;
+  padding: 22px 10px;
+  text-align: center;
+}
+
+.cat-icon {
+  width: 56px;
+  height: 56px;
+  background: #eaf4f6;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  color: #2d6f88;
+  margin: 0 auto 10px;
+}
+
+.cat-name {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.cat-count {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+

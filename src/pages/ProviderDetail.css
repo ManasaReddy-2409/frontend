@@ -1,0 +1,229 @@
+.provider-detail-page {
+  min-height: 100vh;
+  background: #f5f5f5;
+  padding-bottom: 80px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.worker-contact-header {
+  background: linear-gradient(135deg, #1a5f7a 0%, #2d7a9a 100%);
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+}
+
+.worker-contact-back {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.worker-contact-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0;
+  color: white;
+}
+
+.worker-contact-content {
+  padding: 24px 16px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.worker-profile-section {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.worker-avatar-large {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #1a5f7a 0%, #2d7a9a 100%);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48px;
+  font-weight: 700;
+  margin: 0 auto 16px;
+}
+
+.worker-name {
+  font-size: 24px;
+  font-weight: 700;
+  color: #333;
+  margin: 0 0 8px;
+}
+
+.worker-professions {
+  font-size: 16px;
+  color: #666;
+  margin: 0 0 12px;
+}
+
+.worker-badges {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.worker-badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.experience-badge {
+  background: #e3f2fd;
+  color: #1a5f7a;
+}
+
+.rating-badge {
+  background: #fff3e0;
+  color: #f57c00;
+}
+
+.availability-badge-large {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 12px;
+}
+
+.availability-badge-large.available {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.availability-badge-large.available::before {
+  content: '🟢';
+  font-size: 12px;
+}
+
+.service-details-section {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.service-detail-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.service-detail-item:last-child {
+  margin-bottom: 0;
+}
+
+.service-detail-icon {
+  font-size: 24px;
+  flex-shrink: 0;
+  width: 32px;
+  text-align: center;
+}
+
+.service-detail-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.service-detail-label {
+  font-size: 14px;
+  color: #666;
+}
+
+.service-detail-value {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+.contact-actions-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.btn-contact {
+  width: 100%;
+  padding: 16px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  transition: all 0.2s;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-call {
+  background: #FF6B35;
+  color: white;
+}
+
+.btn-call:hover {
+  background: #e55a2b;
+}
+
+.btn-whatsapp {
+  background: #25D366;
+  color: white;
+}
+
+.btn-whatsapp:hover {
+  background: #1da851;
+}
+
+.btn-map {
+  background: white;
+  color: #333;
+  border: 1px solid #e0e0e0;
+}
+
+.btn-map:hover {
+  background: #f5f5f5;
+}
+
+.contact-icon {
+  font-size: 20px;
+}
+
+@media (max-width: 768px) {
+  .worker-avatar-large {
+    width: 100px;
+    height: 100px;
+    font-size: 40px;
+  }
+
+  .worker-name {
+    font-size: 22px;
+  }
+}

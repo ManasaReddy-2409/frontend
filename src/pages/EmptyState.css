@@ -1,0 +1,170 @@
+.empty-state-page {
+  min-height: 100vh;
+  background: #f5f5f5;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.empty-state-header {
+  background: linear-gradient(135deg, #1a5f7a 0%, #2d7a9a 100%);
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+}
+
+.empty-state-back-button {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.empty-state-header-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0;
+  color: white;
+}
+
+.empty-state-content {
+  padding: 40px 20px;
+  text-align: center;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.empty-state-icon-circle {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 32px;
+  background: #e3f2fd;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.empty-state-icon {
+  font-size: 64px;
+  color: #1a5f7a;
+}
+
+.empty-state-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1a5f7a;
+  margin: 0 0 16px;
+}
+
+.empty-state-description {
+  font-size: 16px;
+  color: #666;
+  line-height: 1.6;
+  margin: 0 0 32px;
+}
+
+.empty-state-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+
+.btn-empty-primary {
+  width: 100%;
+  padding: 16px;
+  background: #FF6B35;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-empty-primary:hover {
+  background: #e55a2b;
+}
+
+.btn-empty-secondary {
+  width: 100%;
+  padding: 16px;
+  background: white;
+  color: #333;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-empty-secondary:hover {
+  background: #f5f5f5;
+}
+
+.popular-categories-section {
+  text-align: left;
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.popular-categories-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin: 0 0 16px;
+}
+
+.popular-categories-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.popular-category-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: #f5f5f5;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+  text-align: left;
+}
+
+.popular-category-item:hover {
+  background: #e0e0e0;
+}
+
+.category-icon {
+  font-size: 24px;
+}
+
+.category-text {
+  flex: 1;
+  font-size: 16px;
+  color: #333;
+  font-weight: 500;
+}
+
+.category-arrow {
+  font-size: 20px;
+  color: #1a5f7a;
+}
+
+
+

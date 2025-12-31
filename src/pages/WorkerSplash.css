@@ -1,0 +1,70 @@
+.worker-splash-screen {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1a5f7a 0%, #2d7a9a 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.worker-splash-content {
+  text-align: center;
+  z-index: 1;
+  animation: fadeIn 0.8s ease-in;
+}
+
+.worker-splash-logo-container {
+  margin-bottom: 30px;
+}
+
+.worker-splash-logo-icon {
+  width: 140px;
+  height: 140px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.briefcase-icon {
+  font-size: 64px;
+}
+
+.worker-splash-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: white;
+  margin: 20px 0 12px;
+  letter-spacing: -0.5px;
+}
+
+.worker-splash-subtitle {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 400;
+  margin: 0 0 8px;
+}
+
+.worker-splash-version {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.7);
+  margin: 0;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
